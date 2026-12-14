@@ -1,8 +1,6 @@
-using System;
-
 class Program
 {
-    // Верните true, если n чётное, и false, если нечётное
+  
     static bool IsEven(int n)
     {
         return n % 2 == 0;
