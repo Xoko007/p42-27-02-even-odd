@@ -10,7 +10,7 @@ class Program
 
     static void Main()
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
+     
 
         Check(15, false);
         Check(44, true);
